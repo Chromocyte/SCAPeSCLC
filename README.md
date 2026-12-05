@@ -32,9 +32,13 @@ The v1.4.0 EpiFactors additions extend the distributed data resources; the exist
 
 ## Associated Resources
 
-- **Zenodo dataset (archival repository):** https://doi.org/10.5281/zenodo.19897644
-- **Data paper:**  
-  Shirvaliloo M. SCAPeSCLC: An Integrated Spatial Transcriptomic and Bayesian Pathway Enrichment Dataset for Survival Modeling in Extensive-Stage Small Cell Lung Cancer. *Data*. 2026;11(7):152. https://doi.org/10.3390/data11070152
+[![Zenodo](https://img.shields.io/badge/Zenodo-Dataset-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.19897644)
+[![Data](https://img.shields.io/badge/Data-Publication-49796B?style=flat-square)](https://doi.org/10.3390/data11070152)
+[![NIAID](https://img.shields.io/badge/NIAID-Data%20Ecosystem-205493?style=flat-square)](https://data.niaid.nih.gov/resources?id=zenodo_19897644)
+[![KHDP](https://img.shields.io/badge/KHDP-Data%20Platform-665B91?style=flat-square)](https://khdp.net/database/data-search-detail/scapesclc)
+
+SCAPeSCLC is archived in Zenodo and indexed in the NIAID Data
+Ecosystem and the Korean Health Data Platform (KHDP).
 
 ---
 
