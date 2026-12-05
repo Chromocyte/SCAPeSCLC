@@ -33,9 +33,9 @@ The v1.4.0 EpiFactors additions extend the distributed data resources; the exist
 ## Associated Resources
 
 [![Zenodo](https://img.shields.io/badge/Zenodo-Dataset-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.19897644)
-[![Data](https://img.shields.io/badge/Data-Publication-49796B?style=flat-square)](https://doi.org/10.3390/data11070152)
-[![NIAID](https://img.shields.io/badge/NIAID-Data%20Ecosystem-205493?style=flat-square)](https://data.niaid.nih.gov/resources?id=zenodo_19897644)
-[![KHDP](https://img.shields.io/badge/KHDP-Data%20Platform-665B91?style=flat-square)](https://khdp.net/database/data-search-detail/scapesclc)
+[![OpenAIRE](https://img.shields.io/badge/OpenAIRE-Indexed-4878A8?style=flat-square)](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.23282280)
+[![NIAID](https://img.shields.io/badge/NIAID-Indexed-205493?style=flat-square)](https://data.niaid.nih.gov/resources?id=zenodo_19897644)
+[![KHDP](https://img.shields.io/badge/KHDP-Hosted-57965E?style=flat-square)](https://khdp.net/database/data-search-detail/scapesclc)
 
 SCAPeSCLC is archived in Zenodo, mirrored in the Korea Health Data Platform (KHDP), and indexed in the NIAID Data Ecosystem.
 
