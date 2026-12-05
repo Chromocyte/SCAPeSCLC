@@ -40,6 +40,20 @@ The v1.4.0 EpiFactors additions extend the distributed data resources; the exist
 SCAPeSCLC is archived in Zenodo and indexed in the NIAID Data
 Ecosystem and the Korean Health Data Platform (KHDP).
 
+### Associated Data Paper
+
+**NLM Style**
+
+Shirvaliloo M. SCAPeSCLC: an integrated spatial transcriptomic and Bayesian pathway enrichment dataset for survival modeling in extensive-stage small cell lung cancer. Data. 2026;11(7):152. doi: 10.3390/data11070152.
+
+**APA Style (7th Edition)**
+
+Shirvaliloo, M. (2026). SCAPeSCLC: An integrated spatial transcriptomic and Bayesian pathway enrichment dataset for survival modeling in extensive-stage small cell lung cancer. *Data*, *11*(7), Article 152. https://doi.org/10.3390/data11070152
+
+**Chicago Style (Author–Date)**
+
+Shirvaliloo, Milad. 2026. "SCAPeSCLC: An Integrated Spatial Transcriptomic and Bayesian Pathway Enrichment Dataset for Survival Modeling in Extensive-Stage Small Cell Lung Cancer." *Data* 11 (7): 152. https://doi.org/10.3390/data11070152
+
 ---
 
 # Repository Structure
