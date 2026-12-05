@@ -40,7 +40,7 @@ The v1.4.0 EpiFactors additions extend the distributed data resources; the exist
 SCAPeSCLC is archived in Zenodo and indexed in the NIAID Data
 Ecosystem and the Korean Health Data Platform (KHDP).
 
-### Associated Data Paper
+### Data Paper Citation
 
 **NLM Style**
 
